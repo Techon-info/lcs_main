@@ -34,7 +34,7 @@ const Home = () => {
               <p className={styles.homeDescription}>
                 At Lazeno Consultancy Services, we help ambitious businesses thrive with expert consulting, innovative strategies, and impactful digital solutions. From content creation to SEO, we craft your success story.
               </p>
-              <h2 className={styles.tagline}>"Your vision our strategy."</h2>
+              <h2 className={styles.tagline}>"Your vision our Strategy."</h2>
               <button className={styles.homeButton} onClick={handleBookCall}>Book a Discovery Call</button>
             </div>
 
